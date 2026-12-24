@@ -21,7 +21,7 @@ This study aimed to assess the knowledge, attitudes and practices of antibiotic 
 
 ## Tools
 
-IBM SPSS Statistics (v27), Microsoft Excel (data export, cleaning and scoring), Python (verification, charts and logistic regression).
+IBM SPSS Statistics (v27), Microsoft Excel (data export, cleaning and scoring).
 
 SPSS output excerpt: ![SPSS crosstabs output](images/spss-crosstabs-output.png)
 
@@ -31,7 +31,6 @@ SPSS output excerpt: ![SPSS crosstabs output](images/spss-crosstabs-output.png)
 - **Descriptive analysis:** frequencies and row percentages for all variables.
 - **Multiple response analysis** for "tick all that apply" questions, so respondent totals are not inflated.
 - **Chi-square tests of independence** for 9 factors against knowledge, attitude and practice (27 tests, p < 0.05), with Cramér's V for effect size.
-- **Logistic regression** for adjusted effects on practice, knowledge and attitude.
 
 ## Results
 
@@ -56,7 +55,7 @@ Overall: 54.3% had good knowledge, 29.1% a positive attitude and 24.0% good prac
 | Negative attitude | 18.5% |
 | Positive attitude | 37.3% (χ² = 13.866, p < 0.001, V = 0.20) |
 
-After adjusting for age, education and sex, a positive attitude stayed associated with good practice (odds ratio 2.2, 95% CI 1.2 to 4.0, p = 0.009). Knowledge did not (odds ratio 1.6, 95% CI 0.9 to 2.8, p = 0.14). The model explained little (pseudo R² = 0.06). Even so, 70% of people with good knowledge still had poor practice.
+Attitude had the stronger association. These tests are unadjusted, so they cannot show which of the two matters more on its own. Even so, 70% of people with good knowledge still had poor practice.
 
 ### Reasons for taking antibiotics without a prescription
 
@@ -86,7 +85,7 @@ Percentages are of the 340 respondents who answered the question.
 
 ## Limitations
 
-- Cross-sectional design, so no causal claims. Access and cost are likely barriers, but the survey cannot show they cause misuse.
+- Cross-sectional design, so no causal claims. Tests are unadjusted, so confounding is possible. Access and cost are likely barriers, but the survey cannot show they cause misuse.
 - Self-reported answers.
 - One community. The sample is 56% female, 61% Yoruba and 65% married, so it is not necessarily representative.
 - 4 of 27 tests were significant at 0.05. Three remain significant after a Bonferroni correction (p < 0.0019). Education with knowledge does not.
